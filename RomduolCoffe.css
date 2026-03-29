@@ -1,0 +1,211 @@
+/* --- General Body --- */
+body {
+    height: auto;
+    min-height: 100vh;
+    border: 3px solid gold;
+    border-radius: 10px;
+    background-color: black;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* --- Header --- */
+.Header {
+    display: flex;
+    background-color: black;
+    height: 15vh;
+    gap: 3vw;
+    position: sticky;
+    top: 0;
+    align-items: center;
+    padding: 0 2vw;
+}
+
+#logo {
+    height: 10vh;
+    width: 10vh;
+    border-radius: 50%;
+}
+
+#text1 {
+    color: gold;
+    font-size: 4vw;
+}
+
+/* --- Navigation / Products --- */
+#Product {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3vw;
+    margin: 2vh 0;
+}
+
+a {
+    color: gold;
+    font-size: 2vw;
+    text-decoration: none;
+    transition: 0.3s;
+}
+a:hover {
+    color: white;
+    font-size: 2.5vw;
+}
+
+/* --- Banner --- */
+.banner {
+    background: url(../Image/Banner\ Coffeee.jpg) center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: gold;
+    text-align: center;
+    font-size: 3vw;
+    border: 2px solid black;
+}
+
+#text2 {
+    border: 3px solid gold;
+    background-color: black;
+    padding: 1vh 1vw;
+}
+
+/* --- Cards Section --- */
+.Hight, .Hight1, .About2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3vw;
+    margin: 3vh 2vw;
+}
+#Size1, #size{
+    margin-left: 15%;
+    font-size: 40px;
+    color: gold;
+    background-color: black ;
+}
+
+#cards, #cards1 {
+    height: auto;
+    width: 25vw;
+    max-width: 400px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#cards:hover, #cards1:hover {
+    transform: translateY(-2vh);
+}
+
+/* --- Text & Buttons --- */
+#text3, #text4 {
+    color: gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid gold;
+    padding: 1vh 1vw;
+    transition: 0.2s;
+}
+#text3:hover, #text4:hover {
+    transform: translateX(-1vw);
+    cursor: grab;
+}
+
+button, #click1, #click2 {
+    font-size: 2vw;
+    color: gold;
+    background-color: black;
+    border: 2px solid gold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#click1:hover, #click2:hover {
+    transform: translateX(1vw);
+}
+
+/* --- Preview / Sections --- */
+#Preview, #Pro, .Contact, .Ends, .End {
+    text-align: center;
+    color: gold;
+    background-color: black;
+    font-size: 2vw;
+    margin: 2vh 0;
+    padding: 1vh 1vw;
+}
+
+/* --- Menu Section --- */
+.Menu {
+    text-align: center;
+    color: gold;
+    background: url(../Image/back1.jpg) center/cover no-repeat;
+    height: auto;
+    min-height: 100vh;
+    font-size: 2vw;
+}
+
+/* --- About Section --- */
+.About {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#logoromduol {
+    height: auto;
+    width: 50vw;
+    max-width: 1080px;
+    margin: 2vh;
+}
+.About1 {
+    font-size: 2vw;
+    text-align: center;
+    color: gold;
+    margin: 2vh;
+}
+#ab {
+    text-decoration: underline;
+    color: gold;
+    margin: 2vh;
+}
+
+/* --- Contact Section --- */
+.Contact1 {
+    font-size: 4vw;
+    text-align: center;
+    color: gold;
+    background-color: black;
+    border: 3px solid gold;
+    border-radius: 2vw;
+    text-decoration: underline;
+    padding: 2vh 1vw;
+}
+input, textarea {
+    width: 80%;
+    font-size: 2vw;
+    text-align: center;
+    border: 2px solid gold;
+    margin: 1vh 0;
+}
+
+/* --- Media Queries --- */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    #text1 { font-size: 6vw; }
+    #Product { gap: 5vw; }
+    #cards, #cards1 { width: 35vw; }
+    button, #click1, #click2 { font-size: 3vw; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .Header { flex-direction: column; height: auto; padding: 1vh 0; }
+    #text1 { font-size: 8vw; text-align: center; }
+    #Product { flex-direction: column; margin: 0; gap: 5vh; }
+    #cards, #cards1 { width: 60vw; }
+    .banner { font-size: 5vw; height: 50vh; }
+    button, #click1, #click2 { font-size: 4vw; }
+    input, textarea { width: 90%; font-size: 4vw; }
+}
